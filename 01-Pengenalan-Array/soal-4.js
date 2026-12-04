@@ -1,14 +1,29 @@
 /*
 Nama  : Rivi Melita
-Kelas : X RPL 2
+Kelas : XI RPL 2
 Tugas : Pengenalan Array
 Soal 4
 */
 
-const warna = ["Merah", "Biru", "Hijau", "Kuning"];
+// Membuat Array produk
+const produk = [
+    "Buku",
+    "Pensil",
+    "Penghapus",
+    "Penggaris",
+    "Tas",
+    "Pulpen"
+];
 
-console.log("Array sebelum diubah:", warna);
+// Menampilkan jumlah produk
+console.log("Jumlah produk:", produk.length);
 
-warna[1] = "Ungu";
+// Mengubah elemen pada indeks terakhir
+produk[produk.length - 1] = "Spidol";
 
-console.log("Array setelah diubah:", warna);
+// Mengubah elemen pada indeks tengah sebelah kiri
+const indeksTengahKiri = Math.floor((produk.length - 1) / 2);
+produk[indeksTengahKiri] = "Buku Tulis";
+
+// Menampilkan Array setelah diubah
+console.log("Daftar produk setelah diubah:", produk);
