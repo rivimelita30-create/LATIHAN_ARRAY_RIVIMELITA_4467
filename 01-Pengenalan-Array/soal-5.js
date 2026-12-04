@@ -1,14 +1,28 @@
 /*
 Nama  : Rivi Melita
-Kelas : X RPL 2
+Kelas : XI RPL 2
 Tugas : Pengenalan Array
 Soal 5
 */
 
-const hewan = ["Kucing", "Kelinci", "Burung"];
+// Array nama dan nilai siswa
+const namaSiswa = ["Andi", "Budi", "Citra", "Dewi", "Eko"];
+const nilaiSiswa = [85, 90, 78, 88, 95];
 
-console.log("Sebelum ditambah:", hewan);
+// Menampilkan data awal siswa
+console.log("=== DATA SISWA ===");
 
-hewan.push("Ikan");
+for (let i = 0; i < namaSiswa.length; i++) {
+    console.log(namaSiswa[i] + " : " + nilaiSiswa[i]);
+}
 
-console.log("Setelah ditambah:", hewan);
+// Menambahkan data siswa baru
+namaSiswa.push("Fajar");
+nilaiSiswa.push(87);
+
+// Menampilkan data setelah ditambahkan
+console.log("\n=== DATA SETELAH DITAMBAHKAN ===");
+
+for (let i = 0; i < namaSiswa.length; i++) {
+    console.log(namaSiswa[i] + " : " + nilaiSiswa[i]);
+}
