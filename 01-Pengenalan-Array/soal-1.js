@@ -1,6 +1,6 @@
 /*
 Nama  : Rivi Melita
-Kelas : X RPL 2
+Kelas : XI RPL 2
 Mapel : Pemrograman Web
 Tugas : Pengenalan Array
 Soal 1 - Membuat Array
@@ -8,11 +8,11 @@ Soal 1 - Membuat Array
 
 // Membuat Array daftar siswa
 const daftarSiswa = [
-    "Andi",
-    "Budi",
-    "Citra",
-    "Dewi",
-    "Eko"
+    "Amira",
+    "Sarini",
+    "Zahra",
+    "Dila",
+    "Luthfi"
 ];
 
 // Membuat Array nilai ujian
