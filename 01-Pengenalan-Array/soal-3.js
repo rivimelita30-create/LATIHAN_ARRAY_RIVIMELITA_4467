@@ -5,10 +5,17 @@ Tugas : Pengenalan Array
 Soal 3
 */
 
-// Membuat Array nilai siswa
-const nilaiSiswa = [85, 90, 78, 88, 95];
+const nilaiUjian2 = [80, 75, 90, 85, 70];
 
-// Menampilkan nilai siswa
-console.log("Nilai siswa pertama:", nilaiSiswa[0]);
-console.log("Nilai siswa ketiga:", nilaiSiswa[2]);
-console.log("Nilai siswa kelima:", nilaiSiswa[4]);
+// Mengubah nilai siswa kedua dan ketiga
+nilaiUjian2[1] = 88;
+nilaiUjian2[2] = 78;
+
+// Menampilkan seluruh Array setelah perubahan
+console.log("Nilai setelah diubah:", nilaiUjian2);
+
+// Menampilkan nilai siswa pertama
+console.log("Nilai pertama:", nilaiUjian2[0]);
+
+// Menampilkan nilai siswa terakhir
+console.log("Nilai terakhir:", nilaiUjian2[4]);

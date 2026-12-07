@@ -5,24 +5,42 @@ Tugas : Pengenalan Array
 Soal 5
 */
 
-// Array nama dan nilai siswa
-const namaSiswa = ["Andi", "Budi", "Citra", "Dewi", "Eko"];
-const nilaiSiswa = [85, 90, 78, 88, 95];
+const namaSiswa = [
+    "Andi",
+    "Budi",
+    "Citra",
+    "Dewa",
+    "Eko"
+];
 
-// Menampilkan data awal siswa
-console.log("=== DATA SISWA ===");
+const nilaiSiswa = [80, 75, 90, 85, 70];
 
-for (let i = 0; i < namaSiswa.length; i++) {
-    console.log(namaSiswa[i] + " : " + nilaiSiswa[i]);
-}
+// 1. Jumlah seluruh siswa
+console.log("Jumlah siswa:", namaSiswa.length);
 
-// Menambahkan data siswa baru
-namaSiswa.push("Fajar");
-nilaiSiswa.push(87);
+// 2. Nama dan nilai siswa pertama
+console.log("Siswa pertama:", namaSiswa[0]);
+console.log("Nilainya:", nilaiSiswa[0]);
 
-// Menampilkan data setelah ditambahkan
-console.log("\n=== DATA SETELAH DITAMBAHKAN ===");
+// 3. Nama dan nilai siswa terakhir
+console.log("Siswa terakhir:", namaSiswa[namaSiswa.length - 1]);
+console.log("Nilainya:", nilaiSiswa[nilaiSiswa.length - 1]);
 
-for (let i = 0; i < namaSiswa.length; i++) {
-    console.log(namaSiswa[i] + " : " + nilaiSiswa[i]);
+// 4. Perbarui nilai Budi
+nilaiSiswa[1] = 88;
+
+// 5. Perbarui nilai Eko
+nilaiSiswa[4] = 82;
+
+// 6. Nama dan nilai siswa ketiga
+console.log("Siswa ketiga:", namaSiswa[2]);
+console.log("Nilainya:", nilaiSiswa[2]);
+
+// 7. Tampilkan seluruh isi Array
+console.log("Seluruh nama siswa:", namaSiswa);
+console.log("Seluruh nilai siswa:", nilaiSiswa);
+
+// 8. Memeriksa ketersediaan indeks
+if (namaSiswa[10] === undefined) {
+    console.log("Indeks tidak tersedia!");
 }

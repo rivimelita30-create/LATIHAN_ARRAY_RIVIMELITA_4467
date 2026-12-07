@@ -18,12 +18,17 @@ const produk = [
 // Menampilkan jumlah produk
 console.log("Jumlah produk:", produk.length);
 
-// Mengubah elemen pada indeks terakhir
-produk[produk.length - 1] = "Spidol";
+// Menampilkan indeks terakhir
+const indeksTerakhir = produk.length - 1;
+console.log("Indeks terakhir:", indeksTerakhir);
 
-// Mengubah elemen pada indeks tengah sebelah kiri
+// Menampilkan nama produk terakhir
+console.log("Produk terakhir:", produk[indeksTerakhir]);
+
+// Menampilkan produk tengah sebelah kiri
 const indeksTengahKiri = Math.floor((produk.length - 1) / 2);
-produk[indeksTengahKiri] = "Buku Tulis";
+console.log("Indeks tengah sebelah kiri:", indeksTengahKiri);
+console.log("Produk tengah sebelah kiri:", produk[indeksTengahKiri]);
 
-// Menampilkan Array setelah diubah
-console.log("Daftar produk setelah diubah:", produk);
+// Menampilkan seluruh Array
+console.log("Daftar produk:", produk);
